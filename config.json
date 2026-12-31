@@ -1,0 +1,12 @@
+{
+    "first_run_done": true,
+    "username": "Steve",
+    "version": "1.21.1",
+    "ram": "4G",
+    "java_path": "",
+    "show_snapshots": false,
+    "show_old_versions": false,
+    "resolution": "1280x720",
+    "download_threads": 12,
+    "jvm_extra": "-XX:+UnlockExperimentalVMOptions -XX:+UseG1GC"
+}
